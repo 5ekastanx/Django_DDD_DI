@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyd
+*.pkl
+*.log
+
+# venv / uv environments
+.venv/
+.env/
+*.env
+
+# Django
+*.sqlite3
+/media/
+staticfiles/
+local_settings.py
+
+# IDE
+.vscode/
+.idea/
+
+# PyCharm
+*.iml
+*.ipr
+*.iws
+
+# Byte-compiled / optimized files
+*.egg-info/
+.eggs/
+
+# Migrations cache (optional)
+*/migrations/__pycache__/
+*/migrations/*.pyc
+
+# pytest
+.pytest_cache/
+
+# mypy
+.mypy_cache/
+
+# Coverage
+.coverage
+htmlcov/
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
